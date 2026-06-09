@@ -1,0 +1,13 @@
+{
+  "name": "ArabLingo",
+  "short_name": "ArabLingo",
+  "description": "Aplikasi pembelajaran Bahasa Arab berbasis gamifikasi untuk pelajar Indonesia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5fff7",
+  "theme_color": "#22c55e",
+  "icons": [
+    { "src": "/assets/logo.svg", "sizes": "192x192", "type": "image/svg+xml" },
+    { "src": "/assets/logo.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}
